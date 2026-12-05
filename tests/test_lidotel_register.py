@@ -114,12 +114,22 @@ class LidotelRegisterTests(unittest.TestCase):
         for item in (f'"{PHOTO_TITLE}" by Béria Lima de Rodríguez', "Wikimedia Commons",
                      PHOTO_FILE, "CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0/",
                      "https://commons.wikimedia.org/wiki/User:Beria",
-                     '"Photo: Béria L. Rodríguez @ Wikimedia Commons, cropped. CC BY-SA 3.0"',
-                     "(0, 0, 1480, 1840) of the 3471 by 2408 original", "no other edits",
-                     PHOTO_SHA256, "no wordmark, logo, sign, text or person",
+                     f'"{PHOTO_TITLE}. Photo: Béria L. Rodríguez @ Wikimedia Commons, cropped. '
+                     'CC BY-SA 3.0"',
+                     "(0, 0, 1480, 1840) of the 3471 by 2408 original",
+                     "no other edits; the website may scale it for display",
+                     "the website story change adds it, and that file must match "
+                     f"sha256 {PHOTO_SHA256}",
+                     "no wordmark, logo, sign, text or person",
                      "same CC BY-SA 3.0 licence", "no further restriction",
-                     "not on customer approval", "endorses"):
+                     'In every locale the title, "Béria L. Rodríguez @ Wikimedia Commons" and '
+                     '"CC BY-SA 3.0" stay as written',
+                     "the notice that the photograph was cropped is never dropped",
+                     "not on customer approval",
+                     "nothing on the page suggests the photographer endorses Obenan"):
             self.assertIn(item, image)
+        # The only mention of endorsement is that denial.
+        self.assertEqual(len(re.findall(r"(?i)endors", section())), 1)
 
     def test_AC_LIDOTEL_9_six_measured_hotels_and_photo_kept_apart_from_result(self):
         names = field("Name status")
@@ -129,7 +139,8 @@ class LidotelRegisterTests(unittest.TestCase):
         # Membership of the photographed hotel stays unstated, so the field is pinned whole.
         self.assertEqual(field("Geography and scope"), GEOGRAPHY)
         rest = section().replace(GEOGRAPHY, "")
-        self.assertIsNone(re.search(r"(?i)\b(?:one of|among|part of|in) the six\b", rest))
+        self.assertIsNone(re.search(r"(?i)\b(?:one of|among|part of|in|within|belongs? to|"
+                                    r"included in)\s+(?:the\s+|its\s+|our\s+)?six\b", rest))
         self.assertIn("linking the photographed hotel to the result", field("Prohibited details"))
 
 
