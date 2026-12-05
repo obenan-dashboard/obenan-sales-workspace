@@ -96,6 +96,25 @@ performance data.
 | Approval recorded | 2026-10-12 |
 | Review date | 2027-01-12 |
 
+### The Social Hub
+
+| Field | Approved value |
+|---|---|
+| Status | `APPROVED` for the website story only, in percentages only |
+| Name status | `APPROVED` for three named venues: The Rooftop at The Social Hub Florence Belfiore, The Social Hub Restaurant & Bar Vienna and The Social Hub Berlin Restaurant & Bar. Not approved for any other Social Hub venue or for any results claim about The Social Hub as a whole. The brand's existing entry in the country account index is unchanged. |
+| Metrics status | `APPROVED` as percentages only. Actual counts of customer actions, views, direction requests or menu clicks are not approved on any surface, in any locale, metadata or structured data. |
+| Quote and image status | Logo, customer quotation and customer photograph: `PENDING`; none was supplied or approved. The story's only image is a third-party, openly licensed photograph: "The Social Hub Vienna" by Florian107, Wikimedia Commons, CC BY-SA 4.0, cropped and resized (the adaptation carries the same ShareAlike licence), credited on the page with links to https://commons.wikimedia.org/wiki/File:The_Social_Hub_Vienna.jpg and https://creativecommons.org/licenses/by-sa/4.0/. Its use rests on that licence, not on customer approval. |
+| Approved use | The Obenan website customer story at /customers/the-social-hub/ in en, es, de, nl, tr, pt-BR and pt-PT, and its entry on the /customers/ hub. Not approved for sales decks, PDFs, pitches, proposals, outreach or any other surface until Seven records a wider approval here. |
+| Public source URL | None. The figures come from the private Obenan dashboard, checked on 25 November 2026; the dashboard and its data are not published. |
+| Approved claims and metrics | August to October 2026 compared with August to October 2025. Customer actions on Google: +96% at the Florence Belfiore rooftop, +53% at the Vienna restaurant and bar, +48% at the Berlin restaurant and bar. Google profile views: +17%, +13% and +49% for the same venues in that order. Across the three venues together: direction requests +65%, menu clicks more than tripled. |
+| Measurement window | August to October 2026 compared with August to October 2025. The venues joined Obenan in March and April 2026, so the comparison is the same months before and with Obenan. |
+| Geography and scope | Three venues in Florence, Vienna and Berlin, each compared with itself. Direction requests and menu clicks are the three venues taken together. |
+| Material limitations | Same months year on year, not a controlled test; it does not prove Obenan caused the change. Customer actions follow the Obenan dashboard's total interactions: calls, direction requests, website clicks, messages, bookings, food orders and menu clicks on each venue's Google Business Profile. A call is a tap on the call button, not a completed call. Views and actions are not unique guests, visits, fulfilled bookings or revenue. Counts are withheld under the approval, so the size of each base cannot be judged from the percentages. Direction requests and menu clicks are part of customer actions, not separate gains. No review figure is claimed. |
+| Prohibited details | Any actual count; review figures; claims about The Social Hub as a whole or about any other venue; account identifiers, contacts, correspondence, contracts, billing and raw dashboard exports. |
+| Approved by | Obenan's Head of Customer Success allowed the story with percentages only and not the actual numbers; Seven relayed that limit and instructed publication of the website story on 2026-12-04. Operator authority, not independently checked customer consent. |
+| Approval recorded | 2026-12-04 |
+| Review date | 2027-03-04 |
+
 ## Country account index
 
 | Field | Approved value |
