@@ -96,6 +96,25 @@ performance data.
 | Approval recorded | 2026-10-12 |
 | Review date | 2027-01-12 |
 
+### Lidotel
+
+| Field | Approved value |
+|---|---|
+| Status | `APPROVED` for the website story only, with one aggregate percentage |
+| Name status | `APPROVED` for the hotel group name Lidotel and its six hotels in Venezuela taken together. Not approved for naming an individual hotel in a results claim. The brand's existing entry in the country account index is unchanged. |
+| Metrics status | `APPROVED` as one whole-number percentage only: customer actions across the six hotels together. Actual counts and every other metric are not approved on any surface, in any locale, metadata or structured data. |
+| Quote and image status | Logo, customer quotation and customer photograph: not approved; none was supplied. A third-party, openly licensed photograph may be used only with its title, author, source and licence credited on the page; its use rests on that licence, not on customer approval. |
+| Approved use | The Obenan website customer story at /customers/lidotel/ in en, es, de, nl, tr, pt-BR and pt-PT, and its entry on the /customers/ hub. Not approved for sales decks, PDFs, pitches, proposals, outreach or any other surface until Seven records a wider approval here. |
+| Public source URL | None. The figure comes from the private Obenan dashboard, checked on 25 November 2026; the dashboard and its data are not published. |
+| Approved claims and metrics | Customer actions on Google across the six Lidotel hotels taken together: +57%, August to October 2026 compared with August to October 2025. |
+| Measurement window | August to October 2026 compared with August to October 2025, whole months, the same six hotels in both windows. |
+| Geography and scope | Six hotels in Venezuela, all of the group's hotels on Obenan, combined into one figure. No hotel is compared on its own. |
+| Material limitations | Lidotel used Obenan in both windows, so this is growth in its second year with Obenan, not a comparison of before and with Obenan. Same months year on year, not a controlled test; it does not prove Obenan caused the change. Customer actions follow the Obenan dashboard's total interactions: calls, direction requests, website clicks, messages, bookings, food orders and menu clicks on each hotel's Google Business Profile. A call is a tap on the call button, not a completed call. Actions are not unique guests, stays, fulfilled bookings or revenue. The figure compares the six hotels' combined actions in each window; it is not an average of hotel results and does not mean every hotel grew by that much. Counts are withheld, so the size of the base cannot be judged from the percentage. Rechecked on 2026-12-05 against the record of the dashboard check; the dashboard was not queried again for this entry. |
+| Prohibited details | Any actual count; any per-hotel figure, name in a results claim or ranking; profile views, review reply rate, review, post or time-saved figures; any fractional percentage; claims that every hotel grew or that bookings, guests or revenue grew; logo and quotations; account identifiers, contacts, correspondence, contracts, billing and raw dashboard exports. |
+| Approved by | Seven, direct instruction on 2026-12-05 to publish the Lidotel website story with this one percentage after its dates and figures were rechecked. Operator authority, not independently checked customer consent. |
+| Approval recorded | 2026-12-05 |
+| Review date | 2027-03-05 |
+
 ### The Social Hub
 
 | Field | Approved value |
