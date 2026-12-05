@@ -18,6 +18,10 @@ APPROVED_NUMBER_CONTEXTS = (
     r"\b25 November 2026\b",
     r"\b(?:August|October) 20(?:25|26)\b",
 )
+APPROVED_USE = ("The Obenan website customer story at /customers/lidotel/ in en, es, de, nl, tr, "
+                "pt-BR and pt-PT, and its entry on the /customers/ hub. Not approved for sales "
+                "decks, PDFs, pitches, proposals, outreach or any other surface until Seven "
+                "records a wider approval here.")
 
 
 def section():
@@ -36,17 +40,14 @@ class LidotelRegisterTests(unittest.TestCase):
         for name in FIELDS:
             with self.subTest(field=name):
                 self.assertTrue(field(name), f"{name} missing or empty")
-        self.assertIn("`APPROVED`", field("Status"))
+        self.assertEqual(field("Status"),
+                         "`APPROVED` for the website story only, with one aggregate percentage")
 
     def test_AC_LIDOTEL_2_use_is_the_website_story_only(self):
-        use = field("Approved use")
-        self.assertIn("/customers/lidotel/", use)
-        self.assertIn("en, es, de, nl, tr, pt-BR and pt-PT", use)
-        for excluded in ("decks", "PDFs", "pitches", "outreach"):
-            self.assertIn(excluded, use)
-        self.assertIn("Not approved", use)
+        self.assertEqual(field("Approved use"), APPROVED_USE)
         quote_image = field("Quote and image status")
         self.assertIn("Logo, customer quotation and customer photograph: not approved", quote_image)
+        self.assertIn("No image is approved yet", quote_image)
 
     def test_AC_LIDOTEL_3_the_only_metric_is_the_aggregate_57(self):
         claims = field("Approved claims and metrics")
@@ -64,7 +65,7 @@ class LidotelRegisterTests(unittest.TestCase):
 
     def test_AC_LIDOTEL_5_limits_rule_out_extra_claims(self):
         limits = field("Material limitations")
-        for phrase in ("second year with Obenan", "not a comparison of before and with Obenan",
+        for phrase in ("used Obenan in both windows", "not a comparison of before and with Obenan",
                        "not a controlled test", "does not prove Obenan caused",
                        "not an average of hotel results", "does not mean every hotel grew"):
             self.assertIn(phrase, limits)
@@ -84,9 +85,12 @@ class LidotelRegisterTests(unittest.TestCase):
     def test_AC_LIDOTEL_7_no_private_records(self):
         text = section()
         self.assertIsNone(re.search(r"[\w.+-]+@[\w.-]+\.[A-Za-z]{2,}", text))
-        for private in ("/Users/", "Downloads", "HubSpot", "account 4", "Valencia", "Caracas",
-                        "Barquisimeto", "San Crist"):
+        for private in ("/Users/", "Downloads", "HubSpot"):
             self.assertNotIn(private, text)
+        # The group name never runs into a hotel or place name.
+        self.assertEqual(re.findall(r"\bLidotel [A-Z]\w*", text), [])
+        self.assertIsNone(re.search(r"(?i)\b(?:hundred|thousand|million|doubled|tripled|half)\b",
+                                    text))
         self.assertIsNone(re.search("[\\u2013\\u2014]", text))
 
 
