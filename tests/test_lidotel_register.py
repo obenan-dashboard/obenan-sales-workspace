@@ -10,6 +10,10 @@ FIELDS = ("Status", "Name status", "Metrics status", "Quote and image status", "
           "Public source URL", "Approved claims and metrics", "Measurement window",
           "Geography and scope", "Material limitations", "Prohibited details", "Approved by",
           "Approval recorded", "Review date")
+PHOTO_TITLE = "Lidotel Hotel in Porlamar, Margarita Island"
+PHOTO_FILE = ("https://commons.wikimedia.org/wiki/"
+              "File:Lidotel_Hotel_in_Porlamar,_Margarita_Island.jpg")
+PHOTO_SHA256 = "14d7c9a4f4e2a77a609644accded9c72fa411148e49423dcc4eb41dbc91fbfaf"
 # Numbers the section may carry, each only in its own context. Whatever digits remain
 # after removing them could be an unapproved count, hotel figure or identifier.
 APPROVED_NUMBER_CONTEXTS = (
@@ -17,7 +21,18 @@ APPROVED_NUMBER_CONTEXTS = (
     r"\b20(?:25|26|27)-\d\d-\d\d\b",
     r"\b25 November 2026\b",
     r"\b(?:August|October) 20(?:25|26)\b",
+    r"\b2014-04-19\b",
+    r"\bin 2014\b",
+    r"CC BY-SA 3\.0",
+    r"/licenses/by-sa/3\.0/",
+    r"\(0, 0, 1480, 1840\) of the 3471 by 2408 original",
+    rf"\bsha256 {PHOTO_SHA256}\b",
 )
+GEOGRAPHY = ("The six Lidotel hotels in Venezuela measured on its Obenan account, combined into "
+             "one figure. No hotel is compared on its own. The photograph shows Lidotel's hotel on "
+             "Isla de Margarita; the record does not show whether that hotel is one of the six "
+             "measured, so its caption describes only the photograph and stays visually and "
+             "grammatically separate from the result.")
 APPROVED_USE = ("The Obenan website customer story at /customers/lidotel/ in en, es, de, nl, tr, "
                 "pt-BR and pt-PT, and its entry on the /customers/ hub. Not approved for sales "
                 "decks, PDFs, pitches, proposals, outreach or any other surface until Seven "
@@ -47,7 +62,7 @@ class LidotelRegisterTests(unittest.TestCase):
         self.assertEqual(field("Approved use"), APPROVED_USE)
         quote_image = field("Quote and image status")
         self.assertIn("Logo, customer quotation and customer photograph: not approved", quote_image)
-        self.assertIn("No image is approved yet", quote_image)
+        self.assertIn("Approved image: a crop of the third-party photograph", quote_image)
 
     def test_AC_LIDOTEL_3_the_only_metric_is_the_aggregate_57(self):
         claims = field("Approved claims and metrics")
@@ -87,11 +102,46 @@ class LidotelRegisterTests(unittest.TestCase):
         self.assertIsNone(re.search(r"[\w.+-]+@[\w.-]+\.[A-Za-z]{2,}", text))
         for private in ("/Users/", "Downloads", "HubSpot"):
             self.assertNotIn(private, text)
-        # The group name never runs into a hotel or place name.
-        self.assertEqual(re.findall(r"\bLidotel [A-Z]\w*", text), [])
+        # Outside the photograph's own title, the group name never runs into a hotel name.
+        rest = text.replace(PHOTO_TITLE, "").replace(PHOTO_FILE, "")
+        self.assertEqual(re.findall(r"\bLidotel [A-Z]\w*", rest), [])
         self.assertIsNone(re.search(r"(?i)\b(?:hundred|thousand|million|doubled|tripled|half)\b",
                                     text))
         self.assertIsNone(re.search("[\\u2013\\u2014]", text))
+
+    def test_AC_LIDOTEL_8_photo_is_the_logo_free_crop_with_full_attribution(self):
+        image = field("Quote and image status")
+        for item in (f'"{PHOTO_TITLE}" by Béria Lima de Rodríguez', "Wikimedia Commons",
+                     PHOTO_FILE, "CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0/",
+                     "https://commons.wikimedia.org/wiki/User:Beria",
+                     f'"{PHOTO_TITLE}. Photo: Béria L. Rodríguez @ Wikimedia Commons, cropped. '
+                     'CC BY-SA 3.0"',
+                     "(0, 0, 1480, 1840) of the 3471 by 2408 original",
+                     "no other edits; the website may scale it for display",
+                     "the website story change adds it, and that file must match "
+                     f"sha256 {PHOTO_SHA256}",
+                     "no wordmark, logo, sign, text or person",
+                     "same CC BY-SA 3.0 licence", "no further restriction",
+                     'In every locale the title, "Béria L. Rodríguez @ Wikimedia Commons" and '
+                     '"CC BY-SA 3.0" stay as written',
+                     "the notice that the photograph was cropped is never dropped",
+                     "not on customer approval",
+                     "nothing on the page suggests the photographer endorses Obenan"):
+            self.assertIn(item, image)
+        # The only mention of endorsement is that denial.
+        self.assertEqual(len(re.findall(r"(?i)endors", section())), 1)
+
+    def test_AC_LIDOTEL_9_six_measured_hotels_and_photo_kept_apart_from_result(self):
+        names = field("Name status")
+        self.assertIn("six Lidotel hotels in Venezuela measured on its Obenan account", names)
+        self.assertIn("not the group's total number of hotels", names)
+        self.assertNotIn("its six hotels", section())
+        # Membership of the photographed hotel stays unstated, so the field is pinned whole.
+        self.assertEqual(field("Geography and scope"), GEOGRAPHY)
+        rest = section().replace(GEOGRAPHY, "")
+        self.assertIsNone(re.search(r"(?i)\b(?:one of|among|part of|in|within|belongs? to|"
+                                    r"included in)\s+(?:the\s+|its\s+|our\s+)?six\b", rest))
+        self.assertIn("linking the photographed hotel to the result", field("Prohibited details"))
 
 
 if __name__ == "__main__":
