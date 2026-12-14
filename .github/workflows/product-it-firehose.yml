@@ -1,0 +1,19 @@
+# Posts every product-dev-flow move (a flow:* label added, or the last one removed) to Slack
+# #product-it-firehose. The reusable workflow and its spec live in obenan-iac:
+# spec/features/ci/product-it-firehose.md.
+name: product-it-firehose
+on:
+  issues:
+    types: [labeled, unlabeled]
+  pull_request:
+    types: [labeled, unlabeled]
+
+jobs:
+  firehose:
+    if: startsWith(github.event.label.name, 'flow:')
+    permissions:
+      issues: read
+      pull-requests: read
+    uses: obenan-dashboard/obenan-iac/.github/workflows/product-it-firehose.yml@main
+    secrets:
+      webhook: ${{ secrets.PRODUCT_IT_FIREHOSE_WEBHOOK }}
