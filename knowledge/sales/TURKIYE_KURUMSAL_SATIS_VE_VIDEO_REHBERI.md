@@ -514,21 +514,21 @@ Aşağıdaki metinler çekime hazırlık içindir. Veri yoksa tüm müşteri anl
 
 **Konu** · Müşteri beklerken ne oluyor?
 
-> Müşterilerimiz şubeyi kolayca bulsa bile siparişini alırken zorlanıyor olabilir. Obenan’la bunu bir bölgede inceleme fikrini konuşuyoruz. Yorumlarda beklemenin nerede yaşandığını anlamamız, doğru ekipten destek istememizi kolaylaştırır. İlk adımda hangi bölgenin yorumlarına birlikte bakalım?
+> Müşterilerimiz şubeyi kolayca bulsa bile siparişlerini alırken zorlanıyor olabilir. Obenan’la bir bölgenin yorumlarını birlikte incelemeyi düşünüyoruz. Kasada sıra bekleyenlerle hazır siparişini bulamayanları ayırt edebilirsek şube müdürüne nerede ve neyi kontrol etmesi gerektiğini söyleyebiliriz. Hangi bölgeyle başlayalım?
 
-**Çekim** · 35 saniye, 9:16. Satış temsilcisi yalnızca görüşme notuna sahipse bu planı kullan. Markasız iki bardak, iki kart ve bir tezgâh yeterli. Ürün ekranı, yıldız puanı, müşteri alıntısı veya şube verisi gerekmez.
+**Çekim** · 35 saniye, 9:16. Satış temsilcisi yalnızca görüşme notuna sahipse bu planı kullan. Markasız iki bardak, iki kart ve bir tezgâh yeterli. Ürün ekranı, yıldız puanı, müşteri alıntısı veya şube verisi gerekmez. Bu sürümde logo kullanma. Görüşmede tarih belirlenmediyse kararı tarihsiz bırak.
 
 | Süre | Plan | Ekranda yazı | Seslendirme | Geçiş ve kadraj |
 |---|---|---|---|---|
 | 0-6 sn | İki karton bardak tezgâhta. Biri kasanın, biri hazır sipariş rafının yanında. | İki misafir bekliyor | “Bir kahve zinciri düşünün. İki misafir de bekliyor.” | Bardaklara yukarıdan bak. İlk bardağa yaklaş. |
 | 6-13 sn | Bir el kasaya doğru uzanıyor. Diğeri rafta bardağını arıyor. | Kasada mı, teslimde mi? | “Biri sipariş vermek için sırada. Diğeri hazır kahvesini nereden alacağını arıyor.” | İki eli sırayla göster. Tabela ve yüz kadraj dışında. |
-| 13-21 sn | Boş bir masaya “Sipariş” ve “Teslim” yazan kartlar konuyor. | Yorumlar ne anlatıyor? | “Obenan’ın özetinde bekleme konusu öne çıkarsa, yorumları okuyup bu iki durumu ayırabiliriz.” | Kartlara kes. Telefon dikeyse kartları alt alta yerleştir. |
+| 13-21 sn | Boş bir masaya “Sipariş” ve “Teslim” yazan kartlar konuyor. | Yorumlar ne anlatıyor? | “Obenan’la yorumları özetleyebiliriz. Bekleme konusu öne çıkarsa ilgili yorumları okuyup bu iki durumu ayırabiliriz.” | Kartlara kes. Telefon dikeyse kartları alt alta yerleştir. |
 | 21-29 sn | Teslim kartı tezgâhtaki bardağın yanına taşınıyor. | Şube neyi kontrol etsin? | “Böylece şube müdürü, müşterinin teslim yerini kolayca bulup bulamadığını sahada kontrol edebilir.” | El hareketini izle. Kart ve bardağı ortada tut. |
-| 29-35 sn | Aynı tezgâhta iki bardak. Karar sorusu açılıyor. | Hangi bölgeyle başlayalım? | “İlk olarak hangi bölgenin yorumlarına birlikte bakalım?” | Sabit kadraj. Son üç saniyede yeni bilgi ekleme. |
+| 29-35 sn | Aynı tezgâhta iki bardak. Karar sorusu açılıyor. | Hangi bölgeyle başlayalım? | “Hangi bölgeyle başlayalım?” | Sabit kadraj. Son üç saniyede yeni bilgi ekleme. |
 
-**Ses** · “Bir kahve zinciri düşünün. İki misafir de bekliyor. Biri sipariş vermek için sırada. Diğeri hazır kahvesini nereden alacağını arıyor. Obenan’ın özetinde bekleme konusu öne çıkarsa, yorumları okuyup bu iki durumu ayırabiliriz. Böylece şube müdürü, müşterinin teslim yerini kolayca bulup bulamadığını sahada kontrol edebilir. İlk olarak hangi bölgenin yorumlarına birlikte bakalım?”
+**Ses** · “Bir kahve zinciri düşünün. İki misafir de bekliyor. Biri sipariş vermek için sırada. Diğeri hazır kahvesini nereden alacağını arıyor. Obenan’la yorumları özetleyebiliriz. Bekleme konusu öne çıkarsa ilgili yorumları okuyup bu iki durumu ayırabiliriz. Böylece şube müdürü, müşterinin teslim yerini kolayca bulup bulamadığını sahada kontrol edebilir. Hangi bölgeyle başlayalım?”
 
-**Altyazı taslağı** · 50 kelime. Bu zamanlar çekim planına göredir. Son ses kaydına göre eşleştir.
+**Altyazı taslağı** · 48 kelime. Bu zamanlar çekim planına göredir. Son ses kaydına göre eşleştir.
 
 ~~~srt
 1
@@ -550,13 +550,13 @@ nereden alacağını arıyor.
 
 5
 00:00:13,000 --> 00:00:17,000
-Obenan’ın özetinde bekleme
-konusu öne çıkarsa,
+Obenan’la yorumları özetleyebiliriz.
+Bekleme konusu öne çıkarsa
 
 6
 00:00:17,000 --> 00:00:21,000
-yorumları okuyup bu iki durumu
-ayırabiliriz.
+ilgili yorumları okuyup
+bu iki durumu ayırabiliriz.
 
 7
 00:00:21,000 --> 00:00:25,000
@@ -570,8 +570,7 @@ kontrol edebilir.
 
 9
 00:00:29,000 --> 00:00:34,000
-İlk olarak hangi bölgenin
-yorumlarına birlikte bakalım?
+Hangi bölgeyle başlayalım?
 ~~~
 
 **K3 seçeneği** · Gerçek bir ekranın kullanımına izin varsa 13 ile 21. saniyeler arasında yalnızca ilgili konu kırılımını göster. Müşteri yorumlarını ve kişisel bilgileri görüntüye alma. Demo verisini müşteri bulgusu gibi anlatma.
