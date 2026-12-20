@@ -70,6 +70,13 @@ evidence and final checks. [Reusable proof](knowledge/proof/README.md) has separ
 metric permissions. Local checks: `python3 -m unittest discover -s tests -v` and
 `bash scripts/validate_public_repo.sh`.
 
+## Türkiye sales videos
+
+The [Turkish guide for multi-location sales teams](knowledge/sales/TURKIYE_KURUMSAL_SATIS_VE_VIDEO_REHBERI.md)
+helps an agent turn one customer question into a short film and a note a colleague can
+forward. Choose the decision first, then the audience, sector and available evidence.
+Section 1 includes a copyable prompt. Keep account details and completed videos private.
+
 ## Interactive sections
 
 [The sales toolkit](knowledge/engagement/SALES_TOOLKIT.md) holds six reusable HTML, CSS and
