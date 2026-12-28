@@ -14,6 +14,27 @@ This is the sales counterpart to `obenan-design-workspace`. Same discipline, sam
 a small mandatory bundle, a task router, and deep references that are retrieved only when a
 task needs them.
 
+## First pitch for a hotel or restaurant
+
+Give the agent the public website and language. Add a priority and creator idea if known.
+No client account is needed. A short request is enough.
+
+> Use this workspace to prepare an English pitch for the owner of [venue URL].
+> I create short films and would like to feature [experience].
+
+The [hospitality guide](knowledge/engagement/HOSPITALITY_PITCH.md) includes a
+[fictional worked brief](examples/pottery-stay.json), a printable six-page layout,
+and a [buyer review](knowledge/engagement/HOSPITALITY_REVIEW.md).
+Keep actual briefs and outputs private. A text-only agent returns structured copy for export.
+
+If a chat can list the folder but cannot read its files, attach one text file instead.
+From a clean checkout, export the public guide, example, product facts, proof and review
+together. Use a new chat with the same request. The export contains no property input.
+
+```sh
+python3 scripts/hospitality_packet.py > ../Obenan-Hospitality.txt
+```
+
 ## Layer 1, the mandatory bundle
 
 Every agent reads these four, and nothing else, before routing:

@@ -35,6 +35,10 @@ Pick exactly one. They do not blend.
 Infer the task type when the request is clear. A results review is Reporting. Ask only if the
 intent is genuinely ambiguous, not merely because the operator did not supply the label.
 
+For a first hotel or restaurant pitch, including creator partnerships, use **New pitch**
+with the [hospitality guide](knowledge/engagement/HOSPITALITY_PITCH.md).
+Its brief, rendering and review steps govern this short format. No account export needed.
+
 ## Step 2. Retrieve one router row
 
 ```bash

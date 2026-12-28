@@ -74,8 +74,8 @@ Do not turn a sampled CPC for one language into a measured cost for every query 
 
 ## What runs in the background
 
-The platform can resynchronize supported information on connected destinations every 48
-hours. The supported-destination roster is not a count of this account's active connections;
+See [the supported refresh cycle](../product/FEATURES_OVERVIEW.md#supported-refresh).
+The supported-destination roster is not a count of this account's active connections;
 field availability varies by destination. Quote field and destination counts only from current
 product evidence. A zero-row directory response means coverage unknown until verified.
 

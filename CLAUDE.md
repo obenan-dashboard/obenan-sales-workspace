@@ -21,7 +21,11 @@ Then follow the row.
 
 ## Building a rendered document
 
-HTML and CSS with print styles, rendered to A4 by system Chrome headless:
+For first hotel or restaurant pitches use the [hospitality guide](knowledge/engagement/HOSPITALITY_PITCH.md)
+and its dedicated JSON, PDF and review steps in place of the generic deck and review validator
+below. No browser is needed for this layout. Return the structured draft when export is unavailable.
+
+For the other formats, respect the operator's browser policy. Where permitted:
 
 ```bash
 "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" \
