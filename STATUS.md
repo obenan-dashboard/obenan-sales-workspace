@@ -2,9 +2,13 @@
 
 What in this repository is settled, what is carried with a caveat, and what is open.
 
-Last updated: 2026-11-01.
+Last updated: 2026-12-28.
 
 ## Settled
+
+- **Hospitality first pitches.** [The owner pitch](knowledge/engagement/HOSPITALITY_PITCH.md)
+  takes a public venue URL and optional creator idea. English PDF drafts need independent
+  review. The text export supports agents that cannot read a repository.
 
 - **Sanitized for team use on 2026-10-05.** The house voice playbook, the worked example and
   the deck skeleton were originally written against real accounts. Contacts, introducers,

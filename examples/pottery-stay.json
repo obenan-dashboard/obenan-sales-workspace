@@ -1,0 +1,28 @@
+{
+  "property": "Larkmoor Hotel",
+  "finding": "A pottery weekend search led us to your class. The booking link led to rooms alone.",
+  "guest": "Where can we stay for a pottery weekend in the Lakes?",
+  "observed": "Our search led to your class calendar. Its Book button opened the general room page.",
+  "route": "Adding Larkmoor and Clay Weekend brought up the stay that includes the class.",
+  "change": "Obenan keeps the Clay Weekend details and direct link together where guests search, even before they know your name.",
+  "offer": "Clay Weekend for two",
+  "link": "https://larkmoor.example/stays/clay-weekend",
+  "publish": "With your website connected, we publish the stay, class dates and booking link together on your domain in a format AI assistants can read.",
+  "verify": "We compare which hotels ChatGPT and Gemini mention for a pottery weekend, which sources they cite and where the links take a guest.",
+  "refresh": "If Friday’s class moves to Saturday, we correct the date where supported. The hotel still manages availability.",
+  "daily": "With daily publishing enabled, a still of the potter at work can lead straight to Clay Weekend from a Google Post.",
+  "feedback": "We group reviews by theme and reply in your voice where authorised. If guests ask about beginners, the next film can show a first lesson.",
+  "concept": "Two cups for Sunday breakfast",
+  "frames": ["Two lumps of clay land on the wheel.", "The potter steadies a guest’s hands.", "Two handmade cups arrive at breakfast."],
+  "post": "What would you make together? Spend a weekend at Larkmoor with a pottery class for two. See the dates and what’s included.",
+  "start": "We start with Clay Weekend.",
+  "owner": "Confirm the class dates, direct link, image rights and profiles we can manage.",
+  "partner": "Film the lesson, supply stills and share a trackable link to the stay.",
+  "first": "Save the current search paths, then publish the approved offer and keep the participating profiles current.",
+  "review": "After 30 days, compare the links guests see, profile clicks and creator referrals. Only your records confirm stays.",
+  "decision": "Approve the Clay Weekend page as the first destination.",
+  "sources": [
+    {"url": "https://larkmoor.example/calendar", "date": "2026-10-12", "fact": "Training fixture. A pottery weekend search led to the calendar and then the room list."},
+    {"url": "https://larkmoor.example/stays/clay-weekend", "date": "2026-10-12", "fact": "Training fixture. The named search found Clay Weekend for two, including a class. Its booking button opened the date picker."}
+  ]
+}

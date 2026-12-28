@@ -167,6 +167,10 @@ Spine: what changed, why, what we did, what happens next.
 
 Spine: a finding about their own estate that they do not have.
 
+For an unpriced hotel or restaurant first pitch, follow the [hospitality guide](HOSPITALITY_PITCH.md)
+instead of the generic build below. The creator is optional. When analytics are unavailable,
+use dated public observations and trace the path to the offer. Do not estimate search volume.
+
 - Do the work before the meeting rather than offering to do it in the meeting. An
   offer to show something live is easy to ignore. A finding is not.
 - Lead with the discovery insight: how many people found them without searching the

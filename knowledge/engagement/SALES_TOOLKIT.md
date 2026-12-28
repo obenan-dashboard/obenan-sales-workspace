@@ -24,6 +24,9 @@ Customer builds live in a private workspace, never in this repository.
    checked findings in the built copy. Keep every disclosure label.
 5. **Render, check and hand over** with the commands at the end. A person reviews and sends.
 
+For a first hospitality PDF, see the [hotel and restaurant guide](HOSPITALITY_PITCH.md).
+It uses a short printable format with a creator option and its own buyer review.
+
 ## Vertical reference guide
 
 Each example is a port of one earlier Obenan pitch site, so an agency agent reuses a proven

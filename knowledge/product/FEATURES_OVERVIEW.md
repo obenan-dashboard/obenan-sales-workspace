@@ -38,6 +38,14 @@ roster because status can change.
   allows it.
 - Coordinate portfolio-level updates while preserving location-specific facts.
 
+### Supported refresh
+
+Obenan can resynchronise supported information on connected destinations every 48 hours.
+For example, a single Saturday closing early can be recorded separately from regular hours.
+This is the operating cycle. Each platform decides which fields it accepts and when an
+update appears. The roster is not the number of active profiles for a particular venue.
+Only quote a field count with dated product evidence.
+
 ### Content and local activity
 
 - Prepare and publish approved local updates to supported channels.
