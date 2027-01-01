@@ -13,6 +13,8 @@ STOP) and the hard stops are in `../AGENTS.md`.
 
 ## Legend, relative to the repository root
 
+- **FILM** [prospect film standard](sales/PROSPECT_FILM.md), required for a bespoke prospect video in any mode. Use the underlying task row. Embedding the existing teaser alone remains Interactive sections.
+
 - **LCB** `knowledge/product/LANGUAGE_AND_CLAIM_BOUNDARIES.md`; **BU** `knowledge/product/BUSINESS_UNITS.md`;
   **VP** `knowledge/product/VALUE_PROPOSITION.md`; **FO** `knowledge/product/FEATURES_OVERVIEW.md`
 - **PR** `knowledge/proof/PUBLIC_PROOF_REGISTER.md`
@@ -45,7 +47,7 @@ STOP) and the hard stops are in `../AGENTS.md`.
 | Win-back | LCB, EM | CB, OBJ, PSY, HV | PR if naming another customer, MCP if they were a customer, ODF, AD | UI, DP, BS, PG, PP | What actually ended it, from the record. Never assert an inferred churn reason. | PARTIAL if the end reason is unverified. Say so. |
 | Upsell | LCB, EM, MCP, ECR | ODF, PSY, HV, FO, AD | PR for reusable proof, OBJ, BU, DIR when directory coverage is named, RDECK for a results review, DP, BS, LOGO | UI unless the gap is a product screen | Discovery first. Reclassify raw search labels; date scores; matched review baseline. Verify entity count. Separate pricing and expansion pitch from the review PDF. | PARTIAL without live/supplied evidence. STOP on unauthorized commercial terms. |
 | Reporting | LCB, MCP, AD, ECR | EM, ODF, HV | PR for reusable proof, PSY, RDECK for rendered reviews, DP, BS, LOGO | UI, PG, PP, OBJ | Verified activation/cutoff and matched baseline. Declines visible. No raw Discovery-as-nonbrand claim, stale current score or scheduled-as-delivered work. | PARTIAL if evidence is incomplete. No causality. Check ledger, actual copy and every rendered page. |
-| New pitch | LCB, EM | HV, PSY, CP, VP, MC | PR if naming another customer, ODF, OBJ, AD, DIR when directory coverage is named, DECK, DP, BS, LOGO, EX | UI, PG, PP | One finding about their own estate, done before the meeting. | PASS only with a real finding. Otherwise it is a template. |
+| New pitch | LCB, EM | HV, PSY, CP, VP, MC | PR if naming another customer, ODF, OBJ, AD, DIR when directory coverage is named, FILM for a prospect video, DECK for a deck, DP, BS, LOGO, EX | UI, PG, PP | One finding about their own estate, done before the meeting. | PASS only with a real finding. Otherwise it is a template. |
 | Proposal | LCB, PG, PP, DRC | EM, VP, FO | HV or WW, DIR when directory coverage is named, DECK, DP, BS, LOGO | UI, CP, EX | Transcript, Language, LOCATIONS, PRICING all present. | STOP if any input is missing. Write the recap first. |
 | Decision pack | LCB, DPACK, BU, FO | HV, DP, BS, LOGO | ECR and MCP for performance evidence, PR for intake-authorized proof, UI for product screens, DIR for coverage | PG, PP, DRC, RDECK, EX unless explicitly supplied as reference | Twelve-field intake plus example paths; buyer asks determine pages. Blue profile. Both customer-specific gates zero; inspect every rendered page. | PARTIAL with private gaps after asking once. NONE permits unpriced work, not invented terms. STOP any unsupported commercial or capability claim. |
 | Interactive sections | LCB, TK | HV, PR, DIR | DPACK for a Decision Pack page, MCP for an existing customer, BU for banking units | PG, PP, DRC, RDECK, UI | The buyer's question picks the sections. Every film, scripted chat, synthetic row and proposed state keeps its label. Unknown is never zero. | PARTIAL with synthetic rows still in place. STOP on an unsourced figure, price or claim. |

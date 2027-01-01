@@ -1,5 +1,7 @@
 # Obenan | Türkiye’de çok şubeli kurumlara satış ve video rehberi
 
+**Aday müşteriye özel film hazırlarken** önce [film standardını](PROSPECT_FILM.md) oku. Beş dakikalık ana filmde aynı akışı, görsel dili, Emma’nın sesini ve hareketli kapanışı kullan. Ekiplere özel kısa videolarda istenen süreyi koru. Her müşteri için kendi şubelerinden doğrulanmış kanıt seç.
+
 **Satış ekibi ve içerik üreten ajanlar için** · 20 Aralık 2026 · Sürüm 1.1
 
 **Bu dosyayı nasıl kullanırsın?** İlk kez okuyorsan bölüm 1’deki talebi kopyala. Önce sektörünü ve kararı verecek kişiyi seç. Bölüm 7’deki çekim planını bölüm 8’deki ekip metinleriyle birleştir. Filmlerdeki kahve zinciri ve diğer vakalar kurmacadır. Gerçek markaya uyarlarken yalnızca teyit ettiğin bilgileri kullan.
