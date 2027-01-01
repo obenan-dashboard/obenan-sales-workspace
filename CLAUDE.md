@@ -13,6 +13,8 @@ Then follow the row.
 
 ## Standing rules
 
+**Prospect films.** Before scripting or editing, follow the [prospect film standard](knowledge/sales/PROSPECT_FILM.md). Keep the five-minute sequence, visual design, Emma’s narration and animated close. Build the story from this buyer’s evidence and check the finished film before handoff.
+
 - You draft, a person sends. Never send, publish or reply on anyone's behalf.
 - Read-only on customer accounts via the Obenan MCP.
 - No price, no customer name and no claim without authorisation or a source.

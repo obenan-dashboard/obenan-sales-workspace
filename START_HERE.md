@@ -18,6 +18,8 @@ the business's behalf.
 
 ## Step 1. Name the task type
 
+**Prospect films.** Before scripting or editing, follow the [prospect film standard](knowledge/sales/PROSPECT_FILM.md). Keep the five-minute sequence, visual design, Emma’s narration and animated close. Build the story from this buyer’s evidence and check the finished film before handoff. A film is a format within the chosen task. For embedding an existing teaser, use Interactive sections.
+
 Pick exactly one. They do not blend.
 
 | Task type | You are doing this when |

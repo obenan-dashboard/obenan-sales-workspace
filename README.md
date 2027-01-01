@@ -70,6 +70,10 @@ evidence and final checks. [Reusable proof](knowledge/proof/README.md) has separ
 metric permissions. Local checks: `python3 -m unittest discover -s tests -v` and
 `bash scripts/validate_public_repo.sh`.
 
+## Prospect videos
+
+**Prospect films.** Before scripting or editing, follow the [prospect film standard](knowledge/sales/PROSPECT_FILM.md). Keep the five-minute sequence, visual design, Emma’s narration and animated close. Build the story from this buyer’s evidence and check the finished film before handoff.
+
 ## Türkiye sales videos
 
 The [Turkish guide for multi-location sales teams](knowledge/sales/TURKIYE_KURUMSAL_SATIS_VE_VIDEO_REHBERI.md)

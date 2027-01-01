@@ -51,6 +51,8 @@ Stop and ask a person. Do not proceed on an assumption.
 
 ## Retrieval discipline
 
+**Prospect films.** Before scripting or editing, follow the [prospect film standard](knowledge/sales/PROSPECT_FILM.md). Keep the five-minute sequence, visual design, Emma’s narration and animated close. Build the story from this buyer’s evidence and check the finished film before handoff.
+
 Keep the working set small. Large markdown in context degrades reliability, which is why the
 deep references in `reference/` are retrieved on a trigger and cited, never preloaded. If a
 file is not named in your router row, you do not need it yet.
